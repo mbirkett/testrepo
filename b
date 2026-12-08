@@ -1,0 +1,11 @@
+aslr-manager.ps1
+git-gui.exe*
+git-lfs.exe*
+git-receive-pack.exe*
+git-upload-pack.exe*
+git.exe*
+gitk.exe*
+scalar.exe*
+start-ssh-agent.cmd
+start-ssh-pageant.cmd
+tig.exe*
